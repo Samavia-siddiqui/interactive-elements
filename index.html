@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxe Interactive — Navy & Gold</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">LUXE<span class="js-logo-dot logo-dot">✦</span></div>
+      <button class="js-theme-toggle theme-toggle" aria-label="Toggle theme">
+        <span class="theme-toggle__icon">☽</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <p class="hero__eyebrow">Interactive Experience</p>
+      <h1 class="hero__title">Crafted with <span class="hero__accent">Precision</span></h1>
+      <p class="hero__sub">Every interaction is an opportunity to impress.</p>
+    </section>
+
+    <!-- FILTER CARDS -->
+    <section class="section" id="collection">
+      <h2 class="section__title">Our Collection</h2>
+      <div class="filter-bar">
+        <button class="js-filter filter-btn is-active" data-filter="all">All</button>
+        <button class="js-filter filter-btn" data-filter="gold">Gold</button>
+        <button class="js-filter filter-btn" data-filter="silver">Silver</button>
+        <button class="js-filter filter-btn" data-filter="platinum">Platinum</button>
+      </div>
+      <div class="cards-grid" id="js-cards-grid">
+        <article class="card" data-category="gold">
+          <div class="card__badge">Gold</div>
+          <h3 class="card__title">Aurelius Watch</h3>
+          <p class="card__desc">18k gold casing with sapphire crystal glass.</p>
+        </article>
+        <article class="card" data-category="silver">
+          <div class="card__badge card__badge--silver">Silver</div>
+          <h3 class="card__title">Sterling Cufflinks</h3>
+          <p class="card__desc">Hand-polished 925 sterling silver.</p>
+        </article>
+        <article class="card" data-category="platinum">
+          <div class="card__badge card__badge--platinum">Platinum</div>
+          <h3 class="card__title">Platina Ring</h3>
+          <p class="card__desc">Rare platinum with conflict-free diamond.</p>
+        </article>
+        <article class="card" data-category="gold">
+          <div class="card__badge">Gold</div>
+          <h3 class="card__title">Soleil Bracelet</h3>
+          <p class="card__desc">22k gold with hand-engraved motifs.</p>
+        </article>
+        <article class="card" data-category="silver">
+          <div class="card__badge card__badge--silver">Silver</div>
+          <h3 class="card__title">Argent Chain</h3>
+          <p class="card__desc">Fine silver chain, 42cm with lobster clasp.</p>
+        </article>
+        <article class="card" data-category="platinum">
+          <div class="card__badge card__badge--platinum">Platinum</div>
+          <h3 class="card__title">Apex Pendant</h3>
+          <p class="card__desc">Platinum pendant set with princess-cut stone.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section class="section" id="faq">
+      <h2 class="section__title">Questions</h2>
+      <div class="accordion" id="js-accordion">
+        <div class="accordion__item">
+          <button class="js-accordion-btn accordion__btn">
+            <span>What materials do you use?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>We use only certified 18k and 22k gold, 925 sterling silver, and platinum sourced from ethical suppliers with full traceability documentation.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="js-accordion-btn accordion__btn">
+            <span>Do you offer customisation?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>Yes. Every piece can be personalised with engraving, stone selection, and sizing. Contact our atelier for a bespoke consultation.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="js-accordion-btn accordion__btn">
+            <span>What is your return policy?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>We offer a 30-day return window on all standard pieces. Bespoke items are non-refundable but we guarantee satisfaction before final delivery.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="js-accordion-btn accordion__btn">
+            <span>How do I care for my jewellery?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>Store pieces in the provided velvet pouch, away from moisture and direct sunlight. Clean gently with a soft cloth. Avoid harsh chemicals.</p>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <button class="js-accordion-btn accordion__btn">
+            <span>Do you ship internationally?</span>
+            <span class="accordion__icon">+</span>
+          </button>
+          <div class="accordion__body">
+            <p>Yes — we ship to over 80 countries with insured, tracked delivery. Duties and taxes may apply depending on your location.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHARACTER COUNTER -->
+    <section class="section" id="message">
+      <h2 class="section__title">Leave a Note</h2>
+      <div class="counter-box">
+        <label class="counter-label" for="js-textarea">Your message</label>
+        <textarea class="js-textarea counter-textarea" id="js-textarea" placeholder="Write something elegant..." maxlength="200"></textarea>
+        <div class="counter-row">
+          <span class="js-counter counter-display">0 / 200</span>
+          <span class="js-counter-status counter-status"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUBSCRIBE -->
+    <section class="section section--cta">
+      <h2 class="section__title">Join the Circle</h2>
+      <p class="section__sub">Exclusive previews, private events, and curated offers.</p>
+      <button class="js-subscribe subscribe-btn">Subscribe Now</button>
+    </section>
+
+  </main>
+
+  <!-- TOAST -->
+  <div class="js-toast toast" role="alert" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <p>© 2026 Luxe. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
